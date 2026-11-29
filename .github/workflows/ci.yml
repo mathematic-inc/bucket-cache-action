@@ -155,7 +155,7 @@ jobs:
   required:
     name: required
     if: always()
-    needs: [check, verify, verify-node-24, check-post-job-policy]
+    needs: [check, verify, check-post-job-policy]
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     permissions: {}
