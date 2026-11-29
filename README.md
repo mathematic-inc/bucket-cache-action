@@ -317,8 +317,9 @@ than silently reclassified as misses.
 
 ## Development
 
-Node.js 24 or newer is required. mise installs the tools, and ToolConfig writes
-their settings from the policy of the organization. hk runs the checks. Oxfmt
+Node.js 26 or newer is required for development. The action itself runs on
+Node 24. mise installs the tools, and ToolConfig writes their settings from the
+policy of the organization. hk runs the checks. Oxfmt
 formats the source, Oxlint checks it with type information, and TypeScript
 performs a separate typecheck. Action consumers run the committed bundles in
 `dist` and do not need `npm install`.
