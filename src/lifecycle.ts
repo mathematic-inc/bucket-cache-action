@@ -184,7 +184,7 @@ export async function restore(registerPost: boolean): Promise<void> {
       const archive = path.join(directory, "download");
       try {
         await found.storage.download(found.entry, archive, signal);
-        await unpack(archive, compression);
+        await unpack(archive);
       } catch (error) {
         throw tiers.named(found, error);
       }
